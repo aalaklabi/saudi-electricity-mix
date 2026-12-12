@@ -1,12 +1,12 @@
 # Saudi Electricity Generation Mix
 
+See how Saudi Arabia’s reliance on oil and gas for electricity changed, and compare solar and wind across the GCC.
+
+![Published Saudi electricity dashboard showing generation, fuel mix, and Gulf benchmarks](assets/dashboard.jpg)
+
 **Open-data case study · Power BI and DAX · Saudi Arabia and the GCC, 2000–2024**
 
-How did Saudi electricity generation shift between oil, gas, and renewable sources? The study also measures solar and wind generation across the GCC.
-
 [Website case study](https://aalaklabi.com/en/work/saudi-electricity/) · [Interactive dashboard](https://aalaklabi.com/dashboards/saudi-electricity/)
-
-![Published Saudi electricity generation dashboard](assets/dashboard.jpg)
 
 Saudi Arabia generated **454.64 TWh** in 2024, up from **350.64 TWh** in 2015. In the 2024 snapshot, oil accounted for **34.50%**, gas **63.34%**, and solar plus wind **2.16%** of generation.
 
