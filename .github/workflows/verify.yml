@@ -1,0 +1,26 @@
+name: Verify analysis
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Reproduce the pinned Saudi electricity series
+        shell: bash
+        run: |
+          data="$RUNNER_TEMP/owid-energy-data.csv"
+          curl --fail --location --silent --show-error --retry 3 --max-time 180 \
+            'https://raw.githubusercontent.com/owid/energy-data/e7897aed55b514b8d16e0a3d8f1518789ac3de31/owid-energy-data.csv' \
+            --output "$data"
+          python reproduce.py "$data"
